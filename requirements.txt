@@ -1,0 +1,10 @@
+requests==2.32.3
+python-dotenv==1.0.1
+schedule==1.2.2
+yfinance==0.2.43
+pytz==2024.1
+# Official MooMoo/Futu OpenD Python SDK (use a compatible published version)
+futu-api>=7.3.0
+# RSS parsing for news
+feedparser==6.0.11
+openai>=1.35.0
